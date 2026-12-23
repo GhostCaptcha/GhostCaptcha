@@ -1,8 +1,9 @@
-# Mirko Stevic
+# Mirko Stevic & Antonio Tinelli
 
-Security researcher — **Divergence Team**.
+Security researchers — **Divergence Team**.
 
-- GitHub: [@GhostCaptcha](https://github.com/GhostCaptcha)
+- **Mirko Stevic** — [@GhostCaptcha](https://github.com/GhostCaptcha)
+- **Antonio Tinelli**
 - Team & maintained advisories/CVEs: [GhostCaptcha/DivergenceTeam](https://github.com/GhostCaptcha/DivergenceTeam)
 
 ## Advisories & CVEs
