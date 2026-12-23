@@ -17,5 +17,6 @@ Current highlights:
 - **Memorious** — `extract_tar()` path traversal via nested `..` — [issue #239](https://github.com/alephdata/memorious/issues/239)
 - **signac** — tar path traversal in `import_into_project()` on Python < 3.12 — [GHSA-3f4c-crwp-9x84](https://github.com/glotzerlab/signac/security/advisories/GHSA-3f4c-crwp-9x84) (private report, triage)
 - **RTKBase** — update archive upload → root code execution / tar path traversal (critical 9.8) — [GHSA-vw73-g34q-r74c](https://github.com/Stefal/rtkbase/security/advisories/GHSA-vw73-g34q-r74c) (private report, triage)
+- **nbviewer** — GitHub/Gist provider API path traversal leaking private repos/secret gists (High 7.5) — [GHSA-rpwj-4r77-2q7j](https://github.com/jupyter/nbviewer/security/advisories/GHSA-rpwj-4r77-2q7j) (private report, triage)
 
 Reported with **Antonio Tinelli** and **Divergence Team**.
