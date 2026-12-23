@@ -15,5 +15,6 @@ Current highlights:
 - **quickzip** — Zip Slip path traversal in `extract_archive()` — [GHSA-frr4-4vqg-hwf3](https://github.com/GhostCaptcha/quickzip/security/advisories/GHSA-frr4-4vqg-hwf3) (CVE pending)
 - **CodaLab Worksheets** — `un_tar_directory()` containment check bypass — [issue #4611](https://github.com/codalab/codalab-worksheets/issues/4611)
 - **Memorious** — `extract_tar()` path traversal via nested `..` — [issue #239](https://github.com/alephdata/memorious/issues/239)
+- **signac** — tar path traversal in `import_into_project()` on Python < 3.12 — [GHSA-3f4c-crwp-9x84](https://github.com/glotzerlab/signac/security/advisories/GHSA-3f4c-crwp-9x84) (private report, triage)
 
 Reported with **Antonio Tinelli** and **Divergence Team**.
