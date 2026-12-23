@@ -21,5 +21,6 @@ Current highlights:
 - **BunkerWeb** — private report, triage (High; details embargoed)
 - **openwrt/asu** — private report, triage (critical; details embargoed)
 - **BentoML** — private report, triage (critical; details embargoed)
+- **Gradio** — private report, triage (critical; details embargoed)
 
 Reported with **Antonio Tinelli** and **Divergence Team**.
