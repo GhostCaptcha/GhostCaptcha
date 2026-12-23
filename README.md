@@ -1,9 +1,9 @@
-# Mirko Stevic & Antonio Tinelli
+# Mirko Stevic & Antonio Giuseppe Tinelli
 
 Security researchers — **Divergence Team**.
 
 - **Mirko Stevic** — [@GhostCaptcha](https://github.com/GhostCaptcha)
-- **Antonio Tinelli**
+- **Antonio Giuseppe Tinelli**
 - Team & maintained advisories/CVEs: [GhostCaptcha/DivergenceTeam](https://github.com/GhostCaptcha/DivergenceTeam)
 
 ## Advisories & CVEs
@@ -29,4 +29,4 @@ Current highlights:
 - **JupyterHub** — private report, triage (High; details embargoed)
 - **Apache Airflow** — email-submitted report, critical (details embargoed)
 
-Reported with **Antonio Tinelli** and **Divergence Team**.
+Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
