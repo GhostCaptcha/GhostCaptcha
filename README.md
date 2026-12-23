@@ -30,5 +30,6 @@ Current highlights:
 - **Apache Airflow** — email-submitted report, critical (details embargoed)
 - **Caddy** — private report, triage (critical; details embargoed)
 - **Traefik** — private report, triage (critical; details embargoed)
+- **Redis** — private report, triage (critical; details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
