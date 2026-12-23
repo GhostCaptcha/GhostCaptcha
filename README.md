@@ -27,5 +27,6 @@ Current highlights:
 - **Prefect** — private report, triage (critical; details embargoed)
 - **Ray** — private report, triage (critical; details embargoed)
 - **JupyterHub** — private report, triage (High; details embargoed)
+- **Apache Airflow** — email-submitted report, critical (details embargoed)
 
 Reported with **Antonio Tinelli** and **Divergence Team**.
