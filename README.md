@@ -24,5 +24,6 @@ Current highlights:
 - **Gradio** — private report, triage (High; details embargoed)
 - **MLflow** — private report, triage (critical; details embargoed)
 - **Argo Workflows** — private report, triage (critical; details embargoed)
+- **Prefect** — private report, triage (critical; details embargoed)
 
 Reported with **Antonio Tinelli** and **Divergence Team**.
