@@ -25,5 +25,6 @@ Current highlights:
 - **MLflow** — private report, triage (critical; details embargoed)
 - **Argo Workflows** — private report, triage (critical; details embargoed)
 - **Prefect** — private report, triage (critical; details embargoed)
+- **Ray** — private report, triage (critical; details embargoed)
 
 Reported with **Antonio Tinelli** and **Divergence Team**.
