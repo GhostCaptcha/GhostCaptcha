@@ -31,5 +31,6 @@ Current highlights:
 - **Caddy** — private report, triage (critical; details embargoed)
 - **Traefik** — private report, triage (critical; details embargoed)
 - **Redis** — private report, triage (critical; details embargoed)
+- **Argo Events** — private report, triage (critical; details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
