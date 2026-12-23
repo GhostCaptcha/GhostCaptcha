@@ -28,5 +28,6 @@ Current highlights:
 - **Ray** — private report, triage (critical; details embargoed)
 - **JupyterHub** — private report, triage (High; details embargoed)
 - **Apache Airflow** — email-submitted report, critical (details embargoed)
+- **Caddy** — private report, triage (critical; details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
