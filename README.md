@@ -19,5 +19,6 @@ Current highlights:
 - **RTKBase** — update archive upload → root code execution / tar path traversal (critical 9.8) — [GHSA-vw73-g34q-r74c](https://github.com/Stefal/rtkbase/security/advisories/GHSA-vw73-g34q-r74c) (private report, triage)
 - **nbviewer** — GitHub/Gist provider API path traversal leaking private repos/secret gists (High 7.5) — [GHSA-rpwj-4r77-2q7j](https://github.com/jupyter/nbviewer/security/advisories/GHSA-rpwj-4r77-2q7j) (private report, triage)
 - **BunkerWeb** — unauthenticated admin creation via public `/setup` wizard on Quickstart deployments (High 8.1; first-visitor-wins bootstrap) — [GHSA-qr42-q7q4-xg85](https://github.com/bunkerity/bunkerweb/security/advisories/GHSA-qr42-q7q4-xg85) (private report, triage)
+- **openwrt/asu** — unauthenticated repository allow-list bypass via dot-segments → build-container code execution (critical 9.8) — [GHSA-8gj7-2xfj-rg89](https://github.com/openwrt/asu/security/advisories/GHSA-8gj7-2xfj-rg89) (private report, triage)
 
 Reported with **Antonio Tinelli** and **Divergence Team**.
