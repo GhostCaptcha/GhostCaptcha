@@ -46,5 +46,6 @@ Current highlights:
 - **tensorflow** — private report, triage (details embargoed)
 - **mlrun** — private report, triage (details embargoed)
 - **envoy** — private report, triage (details embargoed)
+- **pandas** — private report, triage (details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
