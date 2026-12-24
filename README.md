@@ -34,5 +34,6 @@ Current highlights:
 - **Argo Events** — private report, triage (critical; details embargoed)
 - **Celery** — private report, triage (critical; details embargoed)
 - **airflow** — private report, triage (details embargoed)
+- **ceph** — private report, triage (details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
