@@ -38,5 +38,6 @@ Current highlights:
 - **code-pathfinder** — private report, triage (details embargoed)
 - **longhorn** — private report, triage (details embargoed)
 - **argo-cd** — private report, triage (details embargoed)
+- **nats-server** — private report, triage (details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
