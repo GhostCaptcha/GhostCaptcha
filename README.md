@@ -43,5 +43,6 @@ Current highlights:
 - **vscode-ltex-plus** — private report, triage (details embargoed)
 - **opentelemetry-collector** — private report, triage (details embargoed)
 - **peoples-speech** — private report, triage (details embargoed)
+- **tensorflow** — private report, triage (details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
