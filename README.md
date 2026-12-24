@@ -41,5 +41,6 @@ Current highlights:
 - **nats-server** — private report, triage (details embargoed)
 - **vitess** — private report, triage (details embargoed)
 - **vscode-ltex-plus** — private report, triage (details embargoed)
+- **opentelemetry-collector** — private report, triage (details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
