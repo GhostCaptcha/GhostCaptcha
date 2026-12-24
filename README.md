@@ -40,5 +40,6 @@ Current highlights:
 - **argo-cd** — private report, triage (details embargoed)
 - **nats-server** — private report, triage (details embargoed)
 - **vitess** — private report, triage (details embargoed)
+- **vscode-ltex-plus** — private report, triage (details embargoed)
 
 Reported with **Antonio Giuseppe Tinelli** and **Divergence Team**.
